@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://uav.chinafriendpro.com/sitemap.xml
